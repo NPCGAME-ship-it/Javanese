@@ -1,0 +1,15 @@
+
+body{
+ background-color: gold;
+}
+a{
+    display: inline-block;
+    padding: 18px 20px;
+    background-color: aqua;
+    color: darkblue;
+    text-decoration: nome;
+    border-radius: 5px;
+    margin-top: 15px;
+    
+}
+

@@ -1,0 +1,12 @@
+body{
+    background-color: antiquewhite;
+}
+a{
+        display: inline-block;
+    padding: 20px 20px;
+    background-color: black;
+    color: white;
+    text-decoration: nome;
+    border-radius: 5px;
+    margin-top: 20px;
+}

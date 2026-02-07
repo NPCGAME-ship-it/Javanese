@@ -1,0 +1,21 @@
+title{
+    display: flex;
+    padding: 30px 20px;
+    background-color: azure;
+    color: gold;
+    text-decoration: line-through;
+    margin-top: 30px;
+}
+body{
+    background-color: darkred;
+}
+h1{
+        display: inline-block;
+    padding: 18px 20px;
+    background-color: tomato;
+    color: khaki;
+    text-decoration: nome;
+    border-radius: 5px;
+    margin-top: 25px;
+}
+        

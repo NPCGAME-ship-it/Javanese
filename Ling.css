@@ -1,0 +1,13 @@
+body{
+    background-color: crimson;
+}
+a{
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: #deb887;
+    color: black;
+    text-decoration: double;
+    border-radius : 40px;
+    margin-right: 20px;
+
+}
